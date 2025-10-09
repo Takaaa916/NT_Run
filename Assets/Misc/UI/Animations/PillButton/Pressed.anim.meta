@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 40322356006b92a4e8401e68d15199d6
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 229396
+  packageName: Hyper-Casual Starter Kit
+  packageVersion: 1.01
+  assetPath: Assets/Hyper Casual Starter Kit/Misc/UI/Animations/PillButton/Pressed.anim
+  uploadId: 528696

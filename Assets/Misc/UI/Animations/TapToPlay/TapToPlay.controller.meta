@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: abedac9b48993bd4c9d29ed92288789f
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 229396
+  packageName: Hyper-Casual Starter Kit
+  packageVersion: 1.01
+  assetPath: Assets/Hyper Casual Starter Kit/Misc/UI/Animations/TapToPlay/TapToPlay.controller
+  uploadId: 528696

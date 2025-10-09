@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 79d1fcdded5e47c49aa1739f8db7eaf0
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 229396
+  packageName: Hyper-Casual Starter Kit
+  packageVersion: 1.01
+  assetPath: Assets/Hyper Casual Starter Kit/Misc/UI/Scripts/CurrentLevelText.cs
+  uploadId: 528696

@@ -1,0 +1,79 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nakam\\Documents\\GitHub\\NT_Run\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{29BF9D67-7425-44A4-8A12-6ABEB11899E3}|Assembly-CSharp.csproj|c:\\users\\nakam\\documents\\github\\nt_run\\assets\\scripts\\horizontalmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29BF9D67-7425-44A4-8A12-6ABEB11899E3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\horizontalmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29BF9D67-7425-44A4-8A12-6ABEB11899E3}|Assembly-CSharp.csproj|c:\\users\\nakam\\documents\\github\\nt_run\\assets\\scripts\\formchange.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29BF9D67-7425-44A4-8A12-6ABEB11899E3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\formchange.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29BF9D67-7425-44A4-8A12-6ABEB11899E3}|Assembly-CSharp.csproj|c:\\users\\nakam\\documents\\github\\nt_run\\assets\\scripts\\collisiondetector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29BF9D67-7425-44A4-8A12-6ABEB11899E3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\collisiondetector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HorizontalMovement.cs",
+              "DocumentMoniker": "C:\\Users\\nakam\\Documents\\GitHub\\NT_Run\\Assets\\Scripts\\HorizontalMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\HorizontalMovement.cs",
+              "ToolTip": "C:\\Users\\nakam\\Documents\\GitHub\\NT_Run\\Assets\\Scripts\\HorizontalMovement.cs",
+              "RelativeToolTip": "Assets\\Scripts\\HorizontalMovement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T13:29:01.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormChange.cs",
+              "DocumentMoniker": "C:\\Users\\nakam\\Documents\\GitHub\\NT_Run\\Assets\\Scripts\\FormChange.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\FormChange.cs",
+              "ToolTip": "C:\\Users\\nakam\\Documents\\GitHub\\NT_Run\\Assets\\Scripts\\FormChange.cs",
+              "RelativeToolTip": "Assets\\Scripts\\FormChange.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T13:28:59.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CollisionDetector.cs",
+              "DocumentMoniker": "C:\\Users\\nakam\\Documents\\GitHub\\NT_Run\\Assets\\Scripts\\CollisionDetector.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CollisionDetector.cs",
+              "ToolTip": "C:\\Users\\nakam\\Documents\\GitHub\\NT_Run\\Assets\\Scripts\\CollisionDetector.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CollisionDetector.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T13:28:54.468Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a657aad4ef507c64282f91656bbd09cc
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 229396
+  packageName: Hyper-Casual Starter Kit
+  packageVersion: 1.01
+  assetPath: Assets/Hyper Casual Starter Kit/Misc/UI/Animations/SideButton/Pressed.anim
+  uploadId: 528696

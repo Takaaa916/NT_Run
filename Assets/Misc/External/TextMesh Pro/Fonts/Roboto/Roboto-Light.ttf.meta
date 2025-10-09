@@ -1,0 +1,37 @@
+fileFormatVersion: 2
+guid: adb0c8e9901240b4cac942cdcc3c1f4c
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: Roboto
+  fontNames:
+  - Roboto
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 86b30981949ab564f80ad36d12a2dd3e, type: 3}
+  - {fileID: 12800000, guid: e876be827f53dfd4480a0b6095d5610b, type: 3}
+  - {fileID: 12800000, guid: 7020d0a3941038946a40b469506b920e, type: 3}
+  - {fileID: 12800000, guid: f65c93e57266f5c4fb0434173debdab0, type: 3}
+  - {fileID: 12800000, guid: b76f01883902144459604a1bb2fbaf67, type: 3}
+  - {fileID: 12800000, guid: 41896afa7c06ad74685390df55be73c3, type: 3}
+  - {fileID: 12800000, guid: 4d521a6d5267dad4696b4f23765399e5, type: 3}
+  - {fileID: 12800000, guid: 0032187d474ad1448936264760ff19bd, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 229396
+  packageName: Hyper-Casual Starter Kit
+  packageVersion: 1.01
+  assetPath: Assets/Hyper Casual Starter Kit/Misc/External/TextMesh Pro/Fonts/Roboto/Roboto-Light.ttf
+  uploadId: 528696

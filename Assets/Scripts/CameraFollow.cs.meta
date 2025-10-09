@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 79f7814fc6c6e954baa67021f51fe09f
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 229396
+  packageName: Hyper-Casual Starter Kit
+  packageVersion: 1.01
+  assetPath: Assets/Hyper Casual Starter Kit/_Runner/Scripts/CameraFollow.cs
+  uploadId: 528696

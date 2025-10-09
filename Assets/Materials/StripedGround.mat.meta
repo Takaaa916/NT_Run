@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 06ab6860451dda54da3c0966883b5c03
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 229396
+  packageName: Hyper-Casual Starter Kit
+  packageVersion: 1.01
+  assetPath: Assets/Hyper Casual Starter Kit/_Runner/Materials/StripedGround.mat
+  uploadId: 528696

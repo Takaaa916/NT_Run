@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1b1de89b8dd22de4bab7e08f90a25d6e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 229396
+  packageName: Hyper-Casual Starter Kit
+  packageVersion: 1.01
+  assetPath: Assets/Hyper Casual Starter Kit/_Runner/Animations/Player/Walk_N_Land.anim
+  uploadId: 528696

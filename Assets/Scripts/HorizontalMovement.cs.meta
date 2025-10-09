@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 9baeecb0ec171eb48a466ab2c25c1d2a
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 229396
+  packageName: Hyper-Casual Starter Kit
+  packageVersion: 1.01
+  assetPath: Assets/Hyper Casual Starter Kit/_Runner/Scripts/HorizontalMovement.cs
+  uploadId: 528696

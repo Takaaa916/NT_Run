@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 8ad32a27efcc2b34ca6a451b575c35e1
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 229396
+  packageName: Hyper-Casual Starter Kit
+  packageVersion: 1.01
+  assetPath: Assets/Hyper Casual Starter Kit/_Runner/Animations/Player/Character.controller
+  uploadId: 528696

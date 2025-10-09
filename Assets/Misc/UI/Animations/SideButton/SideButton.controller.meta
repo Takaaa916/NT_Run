@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: de0faf3ca5158dc4f954aa329ba187b1
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 229396
+  packageName: Hyper-Casual Starter Kit
+  packageVersion: 1.01
+  assetPath: Assets/Hyper Casual Starter Kit/Misc/UI/Animations/SideButton/SideButton.controller
+  uploadId: 528696

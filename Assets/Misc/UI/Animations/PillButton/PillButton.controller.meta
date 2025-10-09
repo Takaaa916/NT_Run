@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 8a9a48188f9e2ea4eacf10effce2e3dc
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 229396
+  packageName: Hyper-Casual Starter Kit
+  packageVersion: 1.01
+  assetPath: Assets/Hyper Casual Starter Kit/Misc/UI/Animations/PillButton/PillButton.controller
+  uploadId: 528696

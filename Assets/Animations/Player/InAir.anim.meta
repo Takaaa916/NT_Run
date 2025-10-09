@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ba176ba61360fe049afe53e55a5a331d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 229396
+  packageName: Hyper-Casual Starter Kit
+  packageVersion: 1.01
+  assetPath: Assets/Hyper Casual Starter Kit/_Runner/Animations/Player/InAir.anim
+  uploadId: 528696

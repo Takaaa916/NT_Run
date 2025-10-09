@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 3567f27f90bd8a84bb730ae82e1d867d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 229396
+  packageName: Hyper-Casual Starter Kit
+  packageVersion: 1.01
+  assetPath: Assets/Hyper Casual Starter Kit/_Runner/Animations/Camera/LookAtFinish.anim
+  uploadId: 528696

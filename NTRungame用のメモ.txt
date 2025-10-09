@@ -1,0 +1,7 @@
+NTRunGame用のメモ
+
+Runnerゲームの提出用リンク
+https://supersonic.com/unity-runners/?utm_source=unity&utm_medium=website
+
+インストールしたランナーアセットの説明
+https://assetstore.unity.com/packages/templates/systems/hyper-casual-starter-kit-229396#description
